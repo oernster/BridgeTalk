@@ -440,3 +440,7 @@ footer .mono { font-family: var(--mono); color: var(--accent); }
   .fade { animation: none; }
   .btn:hover, .features .card:hover { transform: none; }
 }
+
+/* site-chrome-guard: a link in the top bar or footer never breaks inside itself; rows wrap
+   whole links instead and no bar is held to a fixed height. */
+footer a { white-space: nowrap; }
